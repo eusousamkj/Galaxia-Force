@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Galáxia Force</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Ctext y='.9em' font-size='9'%3E%E2%AD%90%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<canvas id="bg"></canvas><canvas id="g" width="240" height="360"></canvas>
+<button id="pb" class="btn" data-pause aria-label="Pausar">II</button>
+<button id="tb" class="btn" data-end aria-label="Terminar partida">FIM</button>
+<div id="menu" class="scr on"><h1 id="tt"><span>GALAXIA</span><small>FORCE</small></h1>
+ <button class="mi" id="mc" data-go="cont2" style="display:none">CONTINUAR</button><button class="mi" data-go="play">JOGAR</button><button class="mi" data-go="free">MODO LIVRE</button><button class="mi" data-go="shop">LOJA</button><button class="mi" data-go="rank">RANKING</button><button class="mi" data-go="how">COMO JOGAR?</button><button class="mi" data-go="set">CONFIGURAÇÕES</button><button class="mi" data-go="cred">CRÉDITOS</button><div id="cn"></div>
+</div>
+<div id="rank" class="scr"><div class="pn"><h2>RANKING</h2><div id="rl"></div></div>
+ <button class="btn" data-go="clear">LIMPAR RANKING</button><button class="btn" data-go="menu">VOLTAR</button></div>
+<div id="how" class="scr"><div class="pn"><h2>COMO JOGAR?</h2><div id="hw"></div></div><button class="btn" data-go="menu">VOLTAR</button></div>
+<div id="set" class="scr"><div class="pn"><h2>CONFIGURAÇÕES</h2>
+ <div class="sr"><span>MÚSICA</span><button class="btn sm" data-t="mus"></button></div>
+ <input type="range" min="0" max="100" data-v="mv" aria-label="Volume da música">
+ <div class="sr"><span>EFEITOS</span><button class="btn sm" data-t="sfx"></button></div>
+ <input type="range" min="0" max="100" data-v="sv" aria-label="Volume dos efeitos">
+ <div class="sr"><span>TEMAS</span></div><div class="sr"><button class="btn sm" data-th="0"></button><button class="btn sm" data-th="1"></button><button class="btn sm" data-th="2"></button></div>
+ <div class="sr"><span>PAUSA AO SAIR</span><button class="btn sm" data-t="fp"></button></div>
+ <p>Pause a partida com P, ESC ou o botão II.</p></div><button class="btn" data-go="menu">VOLTAR</button></div>
+<div id="cred" class="scr"><div class="pn"><h2>CRÉDITOS</h2><p>DESENVOLVIMENTO</p><p style="color:#09D8C7">Samyra Nogueira</p><p>PROJETO</p><p style="color:#09D8C7">Galáxia Force</p></div><button class="btn" data-go="menu">VOLTAR</button></div>
+<div id="over" class="scr"><div class="pn"><h2>FIM DE JOGO</h2><div id="ov"></div>
+ <div id="sf"><div id="msg"></div><input id="nm" maxlength="12" placeholder="SEU NOME" autocomplete="off" aria-label="Seu nome"><div id="er"></div><button class="btn" data-go="save">SALVAR PONTUAÇÃO</button></div></div>
+ <button class="btn" data-go="restart">JOGAR DE NOVO</button><button class="btn" data-go="menu">MENU</button></div>
+<div id="pause" class="scr"><div class="pn"><h2>PAUSADO</h2><p>Respire fundo, piloto.</p></div>
+ <button class="btn" data-go="resume">CONTINUAR</button><button class="btn" data-go="restart">REINICIAR</button><button class="btn" data-go="menu">MENU</button></div>
+<div id="shop" class="scr"><div class="pn"><h2>SPACE SHOP</h2><div id="sc"></div><div><button class="btn sm" data-tab="0">NAVES</button> <button class="btn sm" data-tab="1">ETs</button></div><div id="sm"></div><div id="sl"></div></div><button class="btn" data-go="menu">VOLTAR</button></div>
+<div id="free" class="scr"><div class="pn"><h2>MODO LIVRE</h2><div id="fl"></div></div><button class="btn" data-go="menu">VOLTAR</button></div>
+<div id="end" class="scr"><div class="pn"><h2>DESEJA REALMENTE TERMINAR A PARTIDA?</h2></div><button class="btn" data-go="cont">CONTINUAR JOGANDO</button><button class="btn" data-go="finish">TERMINAR PARTIDA</button></div>
+<div id="cf"></div>
+<script src="js/main.js"></script></body></html>
